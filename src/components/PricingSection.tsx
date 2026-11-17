@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { PriceRow } from "@/components/PriceBox";
-import { Phone, Sparkles, Car, Sofa } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight, Phone, Sparkles, Car, Sofa } from "lucide-react";
 import { BUSINESS } from "@/lib/site";
 import {
   EXTERIOR_PRICES,
@@ -76,6 +77,17 @@ export function PricingSection({ asPage = false }: { asPage?: boolean }) {
           <PriceGroup title="Lakier" icon={Sparkles} items={PAINT_PRICES} asPage={asPage} />
           <PriceGroup title="Zewnętrze" icon={Car} items={EXTERIOR_PRICES} asPage={asPage} />
         </div>
+
+        {!asPage && (
+          <div className="mt-8 text-center">
+            <Link
+              to={"/cennik" as any}
+              className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-md font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary"
+            >
+              Zobacz pełny cennik <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </div>
+        )}
 
         <div className="mt-10 mx-auto max-w-3xl rounded-xl border-silver bg-graphite p-6 sm:p-8 text-center">
           <h3 className="font-display text-2xl font-semibold">Nie ma Twojej usługi na liście?</h3>
