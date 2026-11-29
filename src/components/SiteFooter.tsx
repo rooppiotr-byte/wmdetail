@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logoAsset from "@/assets/wm-detail-logo.png";
+import logoAsset from "@/assets/wm-detail-logo-white.webp";
 import { BUSINESS } from "@/lib/site";
 import { OPEN_COOKIE_SETTINGS_EVENT } from "@/lib/consent";
 
@@ -9,7 +9,7 @@ export function SiteFooter() {
       <div className="max-w-7xl mx-auto grid gap-10 md:grid-cols-4">
         <div className="space-y-3">
           <div className="flex items-center gap-3">
-            <img src={logoAsset} alt="WM Detail Car Detailing — logo" className="h-8 w-auto" width={2048} height={655} loading="lazy" />
+            <img src={logoAsset} alt="WM Detail Car Detailing — logo" className="h-6 w-auto" width={800} height={209} loading="lazy" />
           </div>
           <p className="font-display tracking-widest text-silver text-sm">CAR DETAILING</p>
           <p className="text-sm text-muted-foreground">Detailing samochodowy Dąbrowa Górnicza</p>
