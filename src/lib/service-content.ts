@@ -40,78 +40,100 @@ const BASE_CONTENT: Record<string, ServiceContent> = {
   "korekta-lakieru": {
     sections: [
       {
-        heading: "Co usuwa korekta lakieru",
+        heading: "Czym jest korekta lakieru i jak działa",
         paragraphs: [
-          "Korekta to maszynowe polerowanie lakieru. Pad z pastą ściera cienką warstwę lakieru bezbarwnego, a razem z nią swirle (pajęczynki widoczne w słońcu), hologramy, drobne rysy i matowy nalot po utlenieniu. Kolor robi się głębszy i wraca połysk.",
-          "Głęboką rysę, która przeszła przez lakier bezbarwny, zwykle da się zmniejszyć, ale nie zawsze usunąć bez lakiernika. Mówimy o tym przed rozpoczęciem pracy.",
+          "Korekta lakieru to maszynowe polerowanie, które usuwa z powierzchni cienką warstwę zmatowionego lub porysowanego lakieru bezbarwnego. Dzięki temu znikają drobne rysy, hologramy, swirle (pajączki widoczne w słońcu) i utlenienie, a kolor odzyskuje głębię i połysk.",
+          "Zanim zaczniemy pracę, mierzymy grubość powłoki lakierniczej, aby bezpiecznie dobrać pad, pastę i liczbę etapów. Korekta jednoetapowa poprawia połysk i usuwa lekkie defekty, a wieloetapowa jest przeznaczona dla aut z wyraźniejszymi zarysowaniami.",
+        ],
+      },
+      {
+        heading: "Czego możesz oczekiwać po korekcie",
+        paragraphs: [
+          "Polerowanie nie jest magią: bardzo głębokie rysy, które przechodzą przez lakier bezbarwny, można zredukować, ale nie zawsze da się je całkowicie usunąć bez ingerencji lakiernika. Zawsze mówimy o tym otwarcie jeszcze przed rozpoczęciem pracy.",
+          "Po korekcie lakier jest odsłonięty, dlatego najlepiej zabezpieczyć go woskiem lub powłoką ceramiczną. Korekta jest też standardowym przygotowaniem przed aplikacją powłoki ceramicznej, bo każdy defekt zostałby pod nią zamknięty na długo.",
         ],
       },
     ],
     faq: [
       {
         q: "Czy korekta lakieru usunie każdą rysę?",
-        a: "Nie. Swirle, hologramy i płytkie rysy usuwamy albo wyraźnie zmniejszamy. Rysa, która przeszła przez lakier bezbarwny, może zostać częściowo widoczna. Ocenimy to po obejrzeniu auta.",
+        a: "Nie każdą. Usuwamy lub wyraźnie redukujemy rysy powierzchniowe, hologramy i swirle. Rysy, które przeszły przez lakier bezbarwny, mogą pozostać częściowo widoczne. Ocenę podajemy po obejrzeniu auta.",
       },
       {
         q: "Czy polerowanie szkodzi lakierowi?",
-        a: "Polerowanie zdejmuje cienką warstwę lakieru bezbarwnego. Dlatego siłę zabiegu dobieramy do stanu lakieru.",
+        a: "Polerowanie zdejmuje cienką warstwę lakieru bezbarwnego, dlatego przed pracą mierzymy jego grubość i dobieramy agresywność zabiegu do stanu powłoki.",
       },
       {
-        q: "Co zrobić po korekcie, żeby efekt został na dłużej?",
-        a: "Zabezpieczyć lakier powłoką ceramiczną albo woskiem i myć auto ręcznie. Szczotki w myjni automatycznej mogą go znowu porysować.",
+        q: "Co po korekcie, żeby efekt został na dłużej?",
+        a: "Warto zabezpieczyć lakier powłoką ceramiczną lub woskiem oraz myć auto bezpiecznie, metodą ręczną, bez szczotek automatycznych myjni.",
       },
     ],
   },
   "powloki-ceramiczne": {
     sections: [
       {
-        heading: "Co daje powłoka ceramiczna",
+        heading: "Jak działa powłoka ceramiczna",
         paragraphs: [
-          "To cienka, twarda warstwa nakładana na lakier. Łączy się z jego powierzchnią, dzięki czemu woda i brud słabiej się trzymają, a mycie idzie łatwiej. Kolor wygląda głębiej, a lakier ma osłonę przed promieniowaniem UV, chemią, ptasimi odchodami i owadami.",
-          "Przed odpryskami od kamieni i głębokimi rysami powłoka nie ochroni. Auto z powłoką nadal trzeba prawidłowo myć.",
+          "Powłoka ceramiczna (kwarcowa) to cienka, twarda warstwa nanoszona na lakier, która łączy się z jego powierzchnią i tworzy gładką, odporną barierę. Woda i brud słabo się do niej przyklejają, dlatego auto jest łatwiejsze w myciu i dłużej wygląda na czyste.",
+          "Powłoka wzmacnia głębię koloru i połysk, a także chroni lakier przed promieniowaniem UV, środkami chemicznymi, ptasimi odchodami i owadami. W WM Detail w Dąbrowie Górniczej dobieramy rodzaj powłoki do auta i sposobu jego użytkowania.",
+        ],
+      },
+      {
+        heading: "Dlaczego przygotowanie lakieru jest najważniejsze",
+        paragraphs: [
+          "Trwałość i wygląd powłoki zależą w dużej mierze od przygotowania. Przed aplikacją dokładnie myjemy i oczyszczamy lakier, a w razie potrzeby wykonujemy korekcję, ponieważ wszystkie defekty zostałyby pod powłoką widoczne.",
+          "Powłoka ceramiczna to nie pancerz. Nie chroni przed odpryskami od kamieni ani przed głębokimi rysami, ale znacząco ułatwia pielęgnację i zabezpiecza lakier przed codziennymi czynnikami. Przekażemy Ci zalecenia dotyczące mycia i dbania o auto po aplikacji.",
         ],
       },
     ],
     faq: [
       {
         q: "Czy powłoka ceramiczna chroni przed zarysowaniami?",
-        a: "Zwiększa odporność na drobne rysy. Głębokich rys i odprysków nie zatrzyma.",
+        a: "Zwiększa odporność na drobne zarysowania i ułatwia pielęgnację, ale nie jest pancerzem. Nie zabezpiecza przed odpryskami ani głębokimi rysami.",
       },
       {
         q: "Czy trzeba robić korektę lakieru przed powłoką?",
-        a: "Najczęściej warto. Defekty, których nie usuniemy wcześniej, zostaną pod powłoką i będzie je widać. Zakres przygotowania ustalamy po obejrzeniu auta.",
+        a: "W większości przypadków warto. Powłoka podkreśla stan lakieru, więc defekty zostałyby pod nią zamknięte. Zakres przygotowania ustalamy po obejrzeniu auta.",
       },
       {
         q: "Jak myć samochód z powłoką ceramiczną?",
-        a: "Ręcznie, metodą dwóch wiader, środkiem o neutralnym pH i mikrofibrą. Szczotki w myjniach automatycznych mogą porysować lakier.",
+        a: "Najlepiej ręcznie, metodą dwóch wiader, ze środkami o neutralnym pH i microfibrą. Unikaj szczotek w automatycznych myjniach, które mogą porysować lakier.",
       },
       {
-        q: "Czy można nałożyć powłokę na nowe auto?",
-        a: "Tak. Nowy lakier brudzi się od pierwszych dni, a po transporcie i przygotowaniu w salonie często ma drobne defekty, które lepiej poprawić przed aplikacją.",
+        q: "Czy można pokryć powłoką nowe auto?",
+        a: "Tak. Nowy lakier również zbiera zabrudzenia od pierwszych dni, a po transporcie i przygotowaniu w salonie często ma drobne defekty, które warto poprawić przed aplikacją.",
       },
     ],
   },
   "pranie-tapicerki": {
     sections: [
       {
-        heading: "Jak działa pranie ekstrakcyjne",
+        heading: "Pranie ekstrakcyjne tapicerki samochodowej",
         paragraphs: [
-          "Urządzenie wtłacza w tkaninę roztwór czyszczący i od razu odsysa go razem z brudem, więc materiał nie zostaje przemoczony. Tak usuwamy z tapicerki kurz, plamy, resztki jedzenia i zapachy, które w nią weszły.",
+          "Pranie ekstrakcyjne polega na wprowadzeniu w tkaninę roztworu czyszczącego i natychmiastowym odessaniu go razem z brudem. Dzięki temu z foteli, kanapy, podsufitki i dywaników usuwamy kurz, plamy, resztki jedzenia i zapachy, a materiał nie jest nadmiernie przemoczony.",
+          "Przed praniem sprawdzamy rodzaj materiału i odporność na zabrudzenia, by dobrać odpowiednią chemię. Inaczej czyścimy tkaninę, a inaczej skórę. W przypadku skóry oferujemy czyszczenie, odżywienie i impregnację.",
+        ],
+      },
+      {
+        heading: "Dla kogo jest pranie tapicerki",
+        paragraphs: [
+          "Z usługi najczęściej korzystają osoby, które przewożą dzieci, zwierzęta lub często jeżdżą służbowo, a także klienci przed sprzedażą auta albo po zakupie samochodu używanego. Regularne pranie ogranicza gromadzenie się kurzu i alergenów, a wnętrze odzyskuje świeżość.",
+          "Stare, głęboko wżarte plamy nie zawsze znikają w 100%, ale w większości przypadków udaje się je wyraźnie rozjaśnić. O realnych szansach informujemy przed rozpoczęciem pracy. Orientacyjne ceny prania znajdziesz w cenniku na stronie głównej.",
         ],
       },
     ],
     faq: [
       {
         q: "Czy pranie usunie każdą plamę?",
-        a: "Większość plam da się usunąć albo wyraźnie rozjaśnić. Stare, wżarte zabrudzenia czasem zostają częściowo widoczne. Mówimy o tym przed rozpoczęciem pracy.",
+        a: "Większość plam da się usunąć lub wyraźnie rozjaśnić. Stare i głęboko wżarte zabrudzenia czasem pozostają częściowo widoczne. Mówimy o tym przed rozpoczęciem pracy.",
       },
       {
         q: "Czy pranie tapicerki usuwa zapachy?",
-        a: "Pomaga, bo wypłukuje z materiału to, co pachnie. Przy uporczywym zapachu można dołożyć ozonowanie wnętrza.",
+        a: "Tak, bo usuwamy ich źródło z materiału. Przy uporczywych zapachach pomocne bywa dodatkowo ozonowanie wnętrza.",
       },
       {
         q: "Ile schnie tapicerka po praniu?",
-        a: "To zależy od materiału i warunków. Po odbiorze auto warto porządnie wietrzyć.",
+        a: "Czas schnięcia zależy od materiału i warunków. Metoda ekstrakcyjna ogranicza wilgoć w tapicerce, a po zabiegu zalecamy wietrzenie auta.",
       },
     ],
   },
@@ -182,86 +204,84 @@ const EXTRA_CONTENT: Record<string, ServiceContent> = {
   "korekta-lakieru": {
     sections: [
       {
-        heading: "Jak polerujemy lakier w WM Detail",
+        heading: "Etapy korekty lakieru w WM Detail",
         paragraphs: [
-          "Najpierw myjemy auto i oczyszczamy lakier, żeby resztki brudu nie porysowały go podczas pracy. Potem oglądamy defekty. Na tej podstawie wybieramy pad, pastę i liczbę etapów.",
-          "Po polerowaniu usuwamy resztki pasty i sprawdzamy efekt w świetle, w którym widać pozostałe rysy.",
+          "Pracę zaczynamy od dokładnego umycia i oczyszczenia lakieru z zabrudzeń, aby podczas polerowania nie rysować go resztkami brudu. Następnie oceniamy defekty i mierzymy grubość powłoki lakierniczej, co pozwala bezpiecznie dobrać agresywność zabiegu.",
+          "Właściwe polerowanie wykonujemy maszynowo, z użyciem padów i past dobranych do twardości lakieru i rodzaju defektów. Na końcu usuwamy resztki pasty i oceniamy efekt w świetle, które ujawnia ewentualne pozostałości zarysowań.",
         ],
       },
       {
-        heading: "Kiedy warto zrobić korektę",
+        heading: "Dla kogo jest korekta lakieru",
         paragraphs: [
-          "Gdy po myjniach szczotkowych zostały rysy, lakier zmatowiał, szykujesz auto do sprzedaży albo masz świeżo kupione używane. Korektę robi się też przed nałożeniem powłoki ceramicznej.",
+          "Korekta sprawdza się w autach z zarysowaniami po myjniach automatycznych, w samochodach z matowym lub utlenionym lakierem, przed sprzedażą auta oraz przed aplikacją powłoki ceramicznej. Jest też dobrym pomysłem po zakupie samochodu używanego, gdy chcesz odświeżyć kolor.",
+          "Jeśli zależy Ci na dłuższym utrzymaniu efektu, połącz korektę z powłoką ceramiczną. Na stronie głównej i w cenniku znajdziesz orientacyjne widełki obu usług.",
         ],
       },
     ],
     faq: [
       {
         q: "Ile kosztuje korekta lakieru w Dąbrowie Górniczej?",
-        a: `${describePrices(SERVICE_PRICE_IDS["korekta-lakieru"])}. Ostateczna cena zależy od wielkości auta, stanu lakieru i liczby etapów, dlatego wyceniamy po obejrzeniu samochodu lub zdjęć.`,
+        a: `Orientacyjnie: ${describePrices(SERVICE_PRICE_IDS["korekta-lakieru"])}. Zakres i cena zależą od wielkości auta, stanu lakieru i liczby etapów, dlatego wycenę przygotowujemy po obejrzeniu samochodu lub zdjęć.`,
       },
       {
         q: "Czym różni się korekta jednoetapowa od wieloetapowej?",
-        a: "Jednoetapowa poprawia połysk i usuwa lekkie defekty. Wieloetapowa jest dla aut z wyraźniejszymi rysami. Wymaga więcej pracy, więc kosztuje więcej.",
+        a: "Korekta jednoetapowa usuwa lekkie defekty i poprawia połysk. Wieloetapowa jest przeznaczona do aut z wyraźniejszymi zarysowaniami i wymaga więcej pracy, dlatego jest droższa.",
       },
     ],
   },
   "powloki-ceramiczne": {
     sections: [
       {
-        heading: "Jak nakładamy powłokę",
+        heading: "Jak przebiega aplikacja powłoki ceramicznej",
         paragraphs: [
-          "Zaczynamy od dokładnego mycia i oczyszczenia lakieru. Jeśli lakier tego wymaga, robimy korektę. Potem odtłuszczamy powierzchnię i nakładamy powłokę element po elemencie, w kontrolowanych warunkach.",
-          "Po aplikacji powłoka musi się utwardzić. Powiemy Ci, jak w tym czasie obchodzić się z autem i jak je później myć.",
+          "Najpierw dokładnie myjemy auto i oczyszczamy lakier z zanieczyszczeń. Jeśli lakier wymaga poprawy, wykonujemy korektę, bo powłoka ma być nałożona na możliwie idealną powierzchnię.",
+          "Przed aplikacją odtłuszczamy lakier, a następnie nakładamy powłokę w kontrolowanych warunkach, element po elemencie. Po aplikacji powłoka potrzebuje czasu na utwardzenie, a my przekazujemy zalecenia dotyczące mycia i pielęgnacji w tym okresie.",
         ],
       },
       {
-        heading: "Powłoka na rok, 3 lata czy 5 lat",
+        heading: "Wybór powłoki: 1 rok, 3 lata lub 5 lat",
         paragraphs: [
-          "Dłuższa przewidywana trwałość to wyższa cena i dłuższa ochrona. Przy wyborze bierzemy pod uwagę, jak używasz auta, gdzie parkujesz i jakiego efektu oczekujesz. Możemy to omówić przez telefon albo przy samochodzie.",
+          "W ofercie mamy powłoki o różnej przewidywanej trwałości: 1-roczne, 3-letnie i 5-letnie. Im dłuższa trwałość, tym wyższa cena, ale też większa odporność i dłuższa ochrona lakieru.",
+          "Rodzaj powłoki dobieramy do tego, jak używasz samochodu, gdzie parkujesz i jakiego efektu oczekujesz. Chętnie doradzimy podczas rozmowy telefonicznej lub po obejrzeniu auta.",
         ],
       },
     ],
     faq: [
       {
         q: "Ile kosztuje powłoka ceramiczna w Dąbrowie Górniczej?",
-        a: `${describePrices(SERVICE_PRICE_IDS["powloki-ceramiczne"])}. Cena zależy od wielkości auta i tego, ile pracy wymaga lakier przed aplikacją.`,
+        a: `Orientacyjne ceny: ${describePrices(SERVICE_PRICE_IDS["powloki-ceramiczne"])}. Cena zależy od wielkości auta oraz zakresu przygotowania lakieru, na przykład od potrzeby korekty.`,
       },
       {
         q: "Czy powłoka ceramiczna ma wady?",
-        a: "Nie chroni przed odpryskami ani głębokimi rysami i wymaga prawidłowego mycia.",
+        a: "Nie zabezpiecza przed odpryskami ani głębokimi rysami i wymaga prawidłowego mycia. Za to znacząco ułatwia pielęgnację, zwiększa hydrofobowość i chroni lakier przed codziennymi czynnikami.",
       },
     ],
   },
   "pranie-tapicerki": {
     sections: [
       {
-        heading: "Pranie tapicerki krok po kroku",
+        heading: "Jak wygląda pranie tapicerki krok po kroku",
         paragraphs: [
-          "Odkurzamy wnętrze, oceniamy zabrudzenia, sprawdzamy rodzaj materiału i dobieramy do niego chemię. Plamy traktujemy punktowo, a potem pierzemy fotele i kanapę. W razie potrzeby także podsufitkę i dywaniki.",
+          "Zaczynamy od dokładnego odkurzenia i oceny zabrudzeń. Plamy traktujemy punktowo odpowiednim środkiem, a następnie wykonujemy pranie ekstrakcyjne, które wypłukuje brud z włókien i od razu odsysa wilgoć.",
+          "Pranie obejmuje fotele, kanapę, a w razie potrzeby także podsufitkę i dywaniki. Po zabiegu zalecamy wietrzenie auta, aby tapicerka wyschła jak najszybciej.",
         ],
       },
       {
-        heading: "Tkanina i skóra",
+        heading: "Tapicerka materiałowa i skórzana",
         paragraphs: [
-          "Tkaninę pierzemy ekstrakcyjnie. Skórę czyścimy innymi środkami, potem odżywiamy i impregnujemy. W cenniku to dwie osobne pozycje. Jeśli nie wiesz, z czego są Twoje fotele, wyślij zdjęcia.",
-        ],
-      },
-      {
-        heading: "Kiedy przyjechać na pranie",
-        paragraphs: [
-          "Gdy wozisz dzieci lub zwierzęta albo dużo jeździsz służbowo, a także przed sprzedażą auta i po zakupie używanego.",
+          "Tapicerka materiałowa wymaga prania ekstrakcyjnego, które usuwa kurz i plamy z głębi włókien. Skórę czyścimy innymi środkami, a następnie odżywiamy i impregnujemy, aby była miękka i odporna na zabrudzenia.",
+          "Obie usługi mają w cenniku osobne pozycje, więc od razu wiesz, na jaki koszt możesz liczyć. W razie wątpliwości co do materiału prześlij zdjęcia foteli.",
         ],
       },
     ],
     faq: [
       {
         q: "Ile kosztuje pranie tapicerki samochodowej w Dąbrowie Górniczej?",
-        a: `${describePrices(SERVICE_PRICE_IDS["pranie-tapicerki"])}. Cena zależy od zakresu prac i stanu tapicerki, a wycena jest bezpłatna.`,
+        a: `Orientacyjne ceny: ${describePrices(SERVICE_PRICE_IDS["pranie-tapicerki"])}. Cena zależy od zakresu prac i stanu tapicerki, a wycena jest bezpłatna.`,
       },
       {
         q: "Czy da się wyczyścić fotelik dziecięcy?",
-        a: "Tak, o ile pozwala na to materiał. Przy umawianiu terminu podaj markę i model.",
+        a: "Tak, fotelik można wyczyścić tą samą metodą, o ile materiał na to pozwala. Podaj markę i model przy umawianiu terminu, a ocenimy możliwość czyszczenia.",
       },
     ],
   },

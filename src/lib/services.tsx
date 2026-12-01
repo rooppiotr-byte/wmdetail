@@ -13,14 +13,13 @@ import serviceInterior from "@/assets/lucyna-gt-srodek-nastrone.webp";
 import serviceCeramic from "@/assets/lucid-air-detailing-korekta-ceramika.webp";
 import lucidInterior from "@/assets/lucyna-gt-srodek-nastrone.webp";
 import audiA3Mycie from "@/assets/mycie-detailingowe-audia3.webp";
-import lucidAirPure from "@/assets/detailing-samochodu-lucid-air.webp";
+import lucidGtKorekta from "@/assets/mycie-detailingowe-lucidgt.webp";
 import audiEtronMycie from "@/assets/mycie-zewnetrzne-audi.webp";
 import detailingCupra from "@/assets/detailing-cupra.webp";
 import detailingLucid from "@/assets/detailing-lucid.webp";
 import mycieKomora from "@/assets/mycie-komora.webp";
 import mycieLucidGt from "@/assets/mycie-lucidgt.webp";
 import wizytowkaWmDetail from "@/assets/wizytowka-wmdetail.webp";
-import polerka from "@/assets/korekta-lakieru-polerka.webp";
 
 type GalleryImage = {
   src: string;
@@ -51,7 +50,7 @@ export const ALL_SERVICES: ServiceMeta[] = [
     intro: "Kompleksowe czyszczenie kabiny: tapicerka, skóra, plastiki, podsufitka i wykończenia. Dezynfekcja ozonem usuwa nieprzyjemne zapachy.",
     bullets: ["Pranie tapicerki materiałowej i welurowej", "Czyszczenie i pielęgnacja skóry", "Detailing plastików i wykończeń", "Dezynfekcja ozonem", "Mycie szyb od wewnątrz"],
     image: lucidInterior,
-    alt: "Wnętrze Lucida Grand Touring po detailingu w WM Detail w Dąbrowie Górniczej",
+    alt: "Detailing wnętrza Lucid Air w studio WM Detail w Dąbrowie Górniczej",
     gallery: [
   {
     src: detailingCupra,
@@ -74,16 +73,15 @@ export const ALL_SERVICES: ServiceMeta[] = [
   {
     slug: "korekta-lakieru",
     title: "Korekta lakieru",
-    metaTitle: "Korekta i polerowanie lakieru Dąbrowa Górnicza | WM Detail",
-    description: "Korekta i polerowanie lakieru w Dąbrowie Górniczej od 800 zł. Usuwamy swirle, hologramy i drobne rysy. Bezpłatna wycena.",
-    h1: "Korekta i polerowanie lakieru w Dąbrowie Górniczej",
-    intro: "Polerujemy lakier maszynowo, żeby usunąć swirle, hologramy, drobne rysy i zmatowienia. Zakres dobieramy do stanu lakieru.",
-    bullets: ["Ocena stanu lakieru", "Jedno- lub wieloetapowa korekta", "Usuwanie rys i hologramów", "Lustrzane wykończenie", "Przygotowanie pod powłokę ceramiczną"],
-    image: polerka,
+    metaTitle: "Korekta lakieru cena | Dąbrowa Górnicza | WM Detail",
+    description: "Korekta lakieru w Dąbrowie Górniczej od 800 zł: usuwanie rys i hologramów, maszynowa polerka. Bezpłatna wycena.",
+    h1: "Korekta lakieru samochodowego — cena, Dąbrowa Górnicza",
+    intro: "Maszynowa korekta lakieru przywraca głębię koloru i lustrzane wykończenie. Usuwamy rysy, hologramy, swirle i utlenienie.",
+    bullets: ["Pomiar grubości powłoki lakieru", "Jedno- lub wieloetapowa korekta", "Usuwanie rys i hologramów", "Lustrzane wykończenie", "Przygotowanie pod powłokę ceramiczną"],
+    image: servicePolish,
     alt: "Korekta lakieru maszynową polerką — WM Detail Dąbrowa Górnicza",
     gallery: [
-      { src: polerka, alt: "Maszynowe polerowanie lakieru w studio WM Detail", caption: "Polerowanie maszynowe w naszym studiu" },
-      { src: lucidAirPure, alt: "Czarny Lucid Air Pure po korekcie lakieru w WM Detail w Dąbrowie Górniczej", caption: "Lucid Air Pure — korekta lakieru i powłoka ceramiczna" },
+      { src: lucidGtKorekta, alt: "Lucid GT po korekcie lakieru w WM Detail w Dąbrowie Górniczej", caption: "Lucid GT — korekta lakieru i poprawa głębi koloru" },
     ],
   },
   {
@@ -91,8 +89,8 @@ export const ALL_SERVICES: ServiceMeta[] = [
     title: "Powłoki ceramiczne",
     metaTitle: "Powłoka ceramiczna cena | Dąbrowa Górnicza | WM Detail",
     description: "Powłoki ceramiczne w Dąbrowie Górniczej: 1 rok od 800 zł, 3 lata od 1800 zł, 5 lat od 2400 zł. Ochrona i głębia koloru lakieru.",
-    h1: "Powłoka ceramiczna w Dąbrowie Górniczej: cena i zakres",
-    intro: "Nakładamy powłoki ceramiczne o przewidywanej trwałości roku, 3 lub 5 lat. Auto łatwiej umyć, bo woda i brud słabiej trzymają się lakieru.",
+    h1: "Powłoki ceramiczne na lakier — cennik, Dąbrowa Górnicza",
+    intro: "Profesjonalna aplikacja powłok ceramicznych i kwarcowych. Lakier zyskuje hydrofobowość, odporność na zabrudzenia i głębię koloru na lata.",
     bullets: ["Przygotowanie i korekta lakieru", "Aplikacja powłoki 2H–10H", "Hydrofobowość i efekt samoczyszczenia", "Ochrona przed UV i ptasimi odchodami", "Gwarancja trwałości"],
     image: serviceCeramic,
     alt: "Aplikacja powłoki ceramicznej na lakier samochodu — WM Detail",
@@ -105,8 +103,8 @@ export const ALL_SERVICES: ServiceMeta[] = [
     title: "Pranie tapicerki",
     metaTitle: "Pranie tapicerki samochodowej cena | Dąbrowa Górnicza",
     description: "Pranie tapicerki samochodowej w Dąbrowie Górniczej od 300 zł. Pranie foteli, podsufitki i dywaników, usuwanie plam i zapachów.",
-    h1: "Pranie tapicerki samochodowej w Dąbrowie Górniczej",
-    intro: "Pierzemy ekstrakcyjnie fotele i kanapę, a w razie potrzeby podsufitkę i dywaniki. Skórę czyścimy, odżywiamy i impregnujemy.",
+    h1: "Pranie tapicerki samochodowej — cena, Dąbrowa Górnicza",
+    intro: "Ekstrakcyjne pranie tapicerki usuwa kurz, plamy i alergeny. Wnętrze odzyskuje świeżość, a foteliki dziecięce wracają do stanu fabrycznego.",
     bullets: ["Pranie foteli i kanapy", "Pranie podsufitki", "Pranie dywaników i wykładziny", "Usuwanie plam organicznych", "Neutralizacja zapachów"],
     image: serviceInterior,
     alt: "Pranie tapicerki samochodowej w WM Detail Dąbrowie Górniczej",
@@ -118,17 +116,17 @@ export const ALL_SERVICES: ServiceMeta[] = [
     slug: "mycie-detailingowe",
     title: "Mycie detailingowe",
     metaTitle: "Mycie detailingowe Dąbrowa Górnicza | WM Detail",
-    description: "Ręczne mycie detailingowe samochodu w Dąbrowie Górniczej. Pre wash, dwa wiadra, felgi i opony oraz bezpieczne osuszanie microfibrą.",
+    description: "Bezdotykowe mycie detailingowe samochodu w Dąbrowie Górniczej. Pre wash, dwa wiadra, dekontaminacja chemiczna i bezpieczne osuszanie.",
     h1: "Mycie detailingowe samochodu — Dąbrowa Górnicza",
     intro: "Pełne, bezpieczne mycie samochodu metodą detailingową: pre wash, dwa wiadra, opony, felgi, wnęki i bezpieczne osuszanie microfibrą.",
     bullets: ["Pre wash i piana aktywna", "Mycie metodą dwóch wiader", "Opony, felgi i wnęki", "Mycie szyb i listew", "Bezpieczne osuszanie"],
     image: servicePolish,
-    alt: "Biały Lucid Air GT po detailingu zewnętrznym w studio WM Detail",
+    alt: "Mycie detailingowe samochodu w studio WM Detail",
     gallery: [
   {
     src: mycieLucidGt,
-    alt: "Grafitowy Lucid Grand Touring po myciu zewnętrznym w WM Detail",
-    caption: "Grafitowy Lucid Grand Touring — bezpieczne mycie zewnętrzne",
+    alt: "Lucid Grand Touring po myciu zewnętrznym w WM Detail",
+    caption: "Lucid Grand Touring — bezpieczne mycie zewnętrzne",
   },
   {
     src: mycieKomora,

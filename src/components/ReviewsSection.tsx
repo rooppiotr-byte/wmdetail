@@ -7,32 +7,32 @@ import { BUSINESS } from "@/lib/site";
 const REVIEWS = [
   {
     author: "Łukasz G.",
-    when: "październik 2026",
+    when: "2 tygodnie temu",
     text: "Tesla po wizycie w WM Detail wygląda dosłownie jak nowa! Lakier błyszczy, wnętrze petarda, a całość robi efekt jak przy odbiorze z salonu. Mega robota, pełna profeska i dbałość o każdy detal. Polecam 100%, na pewno wrócę!",
   },
   {
     author: "Marek K.",
-    when: "lipiec 2026",
+    when: "3 miesiące temu",
     text: "Usługa została wykonana bardzo starannie (czyszczenie wnętrza z tapicerką i fotelami). Czas trwania około 4 godzin. Ogólne wrażenie bardzo dobre, auto było bardzo zabrudzone, a po odebraniu wnętrze jak w nowym samochodzie. Z czystym sumieniem mogę polecić tą firmę.",
   },
   {
     author: "Marcel K.",
-    when: "sierpień 2026",
+    when: "2 miesiące temu",
     text: "Dla mnie mega robota zrobiona, auto oddane w dobre ręce i efekt przeszedł oczekiwania, widać dbałość o każdy detal a auto wygląda jak nowe.",
   },
   {
     author: "Dominik S.",
-    when: "październik 2026",
+    when: "4 tygodnie temu",
     text: "Super mycie. Super polerka. Super pranie tapicerek. Polecam.",
   },
   {
     author: "Mateusz J.",
-    when: "sierpień 2026",
+    when: "2 miesiące temu",
     text: "Polecam, fachowa robota, miła obsługa i komunikatywna.",
   },
   {
     author: "Karolina W.",
-    when: "lipiec 2026",
+    when: "3 miesiące temu",
     text: "Profesjonalna usługa. Polecam.",
   },
 ];
@@ -66,7 +66,7 @@ export function ReviewsSection() {
           Co mówią <span className="text-silver">klienci</span>
         </h2>
         <p className="mt-6 text-muted-foreground">
-          <span className="text-signal font-semibold">5,0</span> na 5 · 13 opinii w Google
+          <span className="text-signal font-semibold">5,0</span> na 5 · 10 opinii w Google
         </p>
 
         <div

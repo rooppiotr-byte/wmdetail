@@ -308,13 +308,7 @@ function Index() {
               Obsługujemy klientów z Dąbrowy Górniczej i całego Zagłębia — przyjeżdżają do nas również z Sosnowca, Będzina, Czeladzi, Katowic i Mysłowic.
             </p>
             <p className="text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
-              W studiu robimy{" "}
-              <Link to={"/uslugi/mycie-detailingowe" as any} className="text-silver underline underline-offset-4 hover:text-foreground">mycie detailingowe</Link>,{" "}
-              <Link to={"/uslugi/korekta-lakieru" as any} className="text-silver underline underline-offset-4 hover:text-foreground">korektę i polerowanie lakieru</Link>,{" "}
-              <Link to={"/uslugi/powloki-ceramiczne" as any} className="text-silver underline underline-offset-4 hover:text-foreground">powłoki ceramiczne</Link>,{" "}
-              <Link to={"/uslugi/detailing-wnetrza" as any} className="text-silver underline underline-offset-4 hover:text-foreground">detailing wnętrza</Link> i{" "}
-              <Link to={"/uslugi/pranie-tapicerki" as any} className="text-silver underline underline-offset-4 hover:text-foreground">pranie tapicerki samochodowej</Link>.
-              Zakres prac dobieramy do stanu auta, a wycenę przygotujemy po rozmowie lub na podstawie zdjęć.
+              WM Detail to studio car detailingu, w którym każde auto traktujemy indywidualnie. Wykonujemy mycie detailingowe, maszynową korektę lakieru, aplikację powłok ceramicznych, detailing wnętrza oraz pranie tapicerki. Zakres prac dobieramy do stanu samochodu i Twoich oczekiwań, a wycenę przygotowujemy po rozmowie lub na podstawie zdjęć auta.
             </p>
             <ul className="flex flex-wrap justify-center gap-3 mb-10" aria-label="Miasta, które obsługujemy">
               {AREA_SERVED.map((c) => (
