@@ -55,21 +55,21 @@ function PortfolioPage() {
             <p className="mt-6 text-foreground/80">Wybrane auta, które obsłużyliśmy w WM Detail w Dąbrowie Górniczej.</p>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {PORTFOLIO.map((p, i) => (
-              <figure key={p.title + p.tag + i} className="group relative overflow-hidden rounded-lg border-silver">
+              <figure key={p.title + p.tag + i} className="group overflow-hidden rounded-lg border-silver bg-graphite">
                 <img
                   src={p.img}
                   alt={p.alt}
                   loading="lazy"
                   width={1280}
                   height={896}
-                  className="w-full h-44 sm:h-72 object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-60 sm:h-72 object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-transparent" />
-                <figcaption className="absolute bottom-0 inset-x-0 p-3 sm:p-5">
-                  <h2 className="font-display text-sm sm:text-lg font-semibold leading-tight text-foreground">{p.title}</h2>
-                  <p className="text-[11px] uppercase tracking-[0.18em] text-foreground/90 mt-1">{p.tag}</p>
+                <figcaption className="p-4 sm:p-5">
+                  <h2 className="font-display text-lg font-semibold leading-tight text-foreground">{p.title}</h2>
+                  <p className="text-[11px] uppercase tracking-[0.18em] text-signal mt-1">{p.tag}</p>
+                  <p className="mt-3 text-sm text-foreground/80 leading-relaxed">{p.desc}</p>
                 </figcaption>
               </figure>
             ))}

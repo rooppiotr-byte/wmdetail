@@ -20,6 +20,7 @@ import detailingLucid from "@/assets/detailing-lucid.webp";
 import mycieKomora from "@/assets/mycie-komora.webp";
 import mycieLucidGt from "@/assets/mycie-lucidgt.webp";
 import wizytowkaWmDetail from "@/assets/wizytowka-wmdetail.webp";
+import polerka from "@/assets/korekta-lakieru-polerka.webp";
 
 type GalleryImage = {
   src: string;
@@ -73,14 +74,15 @@ export const ALL_SERVICES: ServiceMeta[] = [
   {
     slug: "korekta-lakieru",
     title: "Korekta lakieru",
-    metaTitle: "Korekta lakieru cena | Dąbrowa Górnicza | WM Detail",
-    description: "Korekta lakieru w Dąbrowie Górniczej od 800 zł: usuwanie rys i hologramów, maszynowa polerka. Bezpłatna wycena.",
-    h1: "Korekta lakieru samochodowego — cena, Dąbrowa Górnicza",
-    intro: "Maszynowa korekta lakieru przywraca głębię koloru i lustrzane wykończenie. Usuwamy rysy, hologramy, swirle i utlenienie.",
+    metaTitle: "Korekta i polerowanie lakieru Dąbrowa Górnicza | WM Detail",
+    description: "Korekta i polerowanie lakieru w Dąbrowie Górniczej od 800 zł. Usuwamy swirle, hologramy i drobne rysy. Bezpłatna wycena.",
+    h1: "Korekta i polerowanie lakieru w Dąbrowie Górniczej",
+    intro: "Polerujemy lakier maszynowo, żeby usunąć swirle, hologramy, drobne rysy i zmatowienia. Przed pracą mierzymy grubość lakieru.",
     bullets: ["Pomiar grubości powłoki lakieru", "Jedno- lub wieloetapowa korekta", "Usuwanie rys i hologramów", "Lustrzane wykończenie", "Przygotowanie pod powłokę ceramiczną"],
     image: servicePolish,
     alt: "Korekta lakieru maszynową polerką — WM Detail Dąbrowa Górnicza",
     gallery: [
+      { src: polerka, alt: "Maszynowe polerowanie lakieru w studio WM Detail", caption: "Polerowanie maszynowe w naszym studiu" },
       { src: lucidGtKorekta, alt: "Lucid GT po korekcie lakieru w WM Detail w Dąbrowie Górniczej", caption: "Lucid GT — korekta lakieru i poprawa głębi koloru" },
     ],
   },
@@ -89,8 +91,8 @@ export const ALL_SERVICES: ServiceMeta[] = [
     title: "Powłoki ceramiczne",
     metaTitle: "Powłoka ceramiczna cena | Dąbrowa Górnicza | WM Detail",
     description: "Powłoki ceramiczne w Dąbrowie Górniczej: 1 rok od 800 zł, 3 lata od 1800 zł, 5 lat od 2400 zł. Ochrona i głębia koloru lakieru.",
-    h1: "Powłoki ceramiczne na lakier — cennik, Dąbrowa Górnicza",
-    intro: "Profesjonalna aplikacja powłok ceramicznych i kwarcowych. Lakier zyskuje hydrofobowość, odporność na zabrudzenia i głębię koloru na lata.",
+    h1: "Powłoka ceramiczna w Dąbrowie Górniczej: cena i zakres",
+    intro: "Nakładamy powłoki ceramiczne o przewidywanej trwałości roku, 3 lub 5 lat. Auto łatwiej umyć, bo woda i brud słabiej trzymają się lakieru.",
     bullets: ["Przygotowanie i korekta lakieru", "Aplikacja powłoki 2H–10H", "Hydrofobowość i efekt samoczyszczenia", "Ochrona przed UV i ptasimi odchodami", "Gwarancja trwałości"],
     image: serviceCeramic,
     alt: "Aplikacja powłoki ceramicznej na lakier samochodu — WM Detail",
@@ -103,8 +105,8 @@ export const ALL_SERVICES: ServiceMeta[] = [
     title: "Pranie tapicerki",
     metaTitle: "Pranie tapicerki samochodowej cena | Dąbrowa Górnicza",
     description: "Pranie tapicerki samochodowej w Dąbrowie Górniczej od 300 zł. Pranie foteli, podsufitki i dywaników, usuwanie plam i zapachów.",
-    h1: "Pranie tapicerki samochodowej — cena, Dąbrowa Górnicza",
-    intro: "Ekstrakcyjne pranie tapicerki usuwa kurz, plamy i alergeny. Wnętrze odzyskuje świeżość, a foteliki dziecięce wracają do stanu fabrycznego.",
+    h1: "Pranie tapicerki samochodowej w Dąbrowie Górniczej",
+    intro: "Pierzemy ekstrakcyjnie fotele i kanapę, a w razie potrzeby podsufitkę i dywaniki. Skórę czyścimy, odżywiamy i impregnujemy.",
     bullets: ["Pranie foteli i kanapy", "Pranie podsufitki", "Pranie dywaników i wykładziny", "Usuwanie plam organicznych", "Neutralizacja zapachów"],
     image: serviceInterior,
     alt: "Pranie tapicerki samochodowej w WM Detail Dąbrowie Górniczej",
