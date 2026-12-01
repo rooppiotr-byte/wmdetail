@@ -13,7 +13,7 @@ import serviceInterior from "@/assets/lucyna-gt-srodek-nastrone.webp";
 import serviceCeramic from "@/assets/lucid-air-detailing-korekta-ceramika.webp";
 import lucidInterior from "@/assets/lucyna-gt-srodek-nastrone.webp";
 import audiA3Mycie from "@/assets/mycie-detailingowe-audia3.webp";
-import lucidGtKorekta from "@/assets/mycie-detailingowe-lucidgt.webp";
+import lucidAirPure from "@/assets/detailing-samochodu-lucid-air.webp";
 import audiEtronMycie from "@/assets/mycie-zewnetrzne-audi.webp";
 import detailingCupra from "@/assets/detailing-cupra.webp";
 import detailingLucid from "@/assets/detailing-lucid.webp";
@@ -51,7 +51,7 @@ export const ALL_SERVICES: ServiceMeta[] = [
     intro: "Kompleksowe czyszczenie kabiny: tapicerka, skóra, plastiki, podsufitka i wykończenia. Dezynfekcja ozonem usuwa nieprzyjemne zapachy.",
     bullets: ["Pranie tapicerki materiałowej i welurowej", "Czyszczenie i pielęgnacja skóry", "Detailing plastików i wykończeń", "Dezynfekcja ozonem", "Mycie szyb od wewnątrz"],
     image: lucidInterior,
-    alt: "Detailing wnętrza Lucid Air w studio WM Detail w Dąbrowie Górniczej",
+    alt: "Wnętrze Lucida Grand Touring po detailingu w WM Detail w Dąbrowie Górniczej",
     gallery: [
   {
     src: detailingCupra,
@@ -77,13 +77,13 @@ export const ALL_SERVICES: ServiceMeta[] = [
     metaTitle: "Korekta i polerowanie lakieru Dąbrowa Górnicza | WM Detail",
     description: "Korekta i polerowanie lakieru w Dąbrowie Górniczej od 800 zł. Usuwamy swirle, hologramy i drobne rysy. Bezpłatna wycena.",
     h1: "Korekta i polerowanie lakieru w Dąbrowie Górniczej",
-    intro: "Polerujemy lakier maszynowo, żeby usunąć swirle, hologramy, drobne rysy i zmatowienia. Przed pracą mierzymy grubość lakieru.",
-    bullets: ["Pomiar grubości powłoki lakieru", "Jedno- lub wieloetapowa korekta", "Usuwanie rys i hologramów", "Lustrzane wykończenie", "Przygotowanie pod powłokę ceramiczną"],
-    image: servicePolish,
+    intro: "Polerujemy lakier maszynowo, żeby usunąć swirle, hologramy, drobne rysy i zmatowienia. Zakres dobieramy do stanu lakieru.",
+    bullets: ["Ocena stanu lakieru", "Jedno- lub wieloetapowa korekta", "Usuwanie rys i hologramów", "Lustrzane wykończenie", "Przygotowanie pod powłokę ceramiczną"],
+    image: polerka,
     alt: "Korekta lakieru maszynową polerką — WM Detail Dąbrowa Górnicza",
     gallery: [
       { src: polerka, alt: "Maszynowe polerowanie lakieru w studio WM Detail", caption: "Polerowanie maszynowe w naszym studiu" },
-      { src: lucidGtKorekta, alt: "Lucid GT po korekcie lakieru w WM Detail w Dąbrowie Górniczej", caption: "Lucid GT — korekta lakieru i poprawa głębi koloru" },
+      { src: lucidAirPure, alt: "Czarny Lucid Air Pure po korekcie lakieru w WM Detail w Dąbrowie Górniczej", caption: "Lucid Air Pure — korekta lakieru i powłoka ceramiczna" },
     ],
   },
   {
@@ -118,17 +118,17 @@ export const ALL_SERVICES: ServiceMeta[] = [
     slug: "mycie-detailingowe",
     title: "Mycie detailingowe",
     metaTitle: "Mycie detailingowe Dąbrowa Górnicza | WM Detail",
-    description: "Bezdotykowe mycie detailingowe samochodu w Dąbrowie Górniczej. Pre wash, dwa wiadra, dekontaminacja chemiczna i bezpieczne osuszanie.",
+    description: "Ręczne mycie detailingowe samochodu w Dąbrowie Górniczej. Pre wash, dwa wiadra, felgi i opony oraz bezpieczne osuszanie microfibrą.",
     h1: "Mycie detailingowe samochodu — Dąbrowa Górnicza",
     intro: "Pełne, bezpieczne mycie samochodu metodą detailingową: pre wash, dwa wiadra, opony, felgi, wnęki i bezpieczne osuszanie microfibrą.",
     bullets: ["Pre wash i piana aktywna", "Mycie metodą dwóch wiader", "Opony, felgi i wnęki", "Mycie szyb i listew", "Bezpieczne osuszanie"],
     image: servicePolish,
-    alt: "Mycie detailingowe samochodu w studio WM Detail",
+    alt: "Biały Lucid Air GT po detailingu zewnętrznym w studio WM Detail",
     gallery: [
   {
     src: mycieLucidGt,
-    alt: "Lucid Grand Touring po myciu zewnętrznym w WM Detail",
-    caption: "Lucid Grand Touring — bezpieczne mycie zewnętrzne",
+    alt: "Grafitowy Lucid Grand Touring po myciu zewnętrznym w WM Detail",
+    caption: "Grafitowy Lucid Grand Touring — bezpieczne mycie zewnętrzne",
   },
   {
     src: mycieKomora,

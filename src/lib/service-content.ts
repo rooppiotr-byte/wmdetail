@@ -54,7 +54,7 @@ const BASE_CONTENT: Record<string, ServiceContent> = {
       },
       {
         q: "Czy polerowanie szkodzi lakierowi?",
-        a: "Polerowanie zdejmuje cienką warstwę lakieru bezbarwnego. Dlatego najpierw mierzymy jego grubość i do niej dobieramy siłę zabiegu.",
+        a: "Polerowanie zdejmuje cienką warstwę lakieru bezbarwnego. Dlatego siłę zabiegu dobieramy do stanu lakieru.",
       },
       {
         q: "Co zrobić po korekcie, żeby efekt został na dłużej?",
@@ -108,10 +108,6 @@ const BASE_CONTENT: Record<string, ServiceContent> = {
       {
         q: "Czy pranie tapicerki usuwa zapachy?",
         a: "Pomaga, bo wypłukuje z materiału to, co pachnie. Przy uporczywym zapachu można dołożyć ozonowanie wnętrza.",
-      },
-      {
-        q: "Ile trwa pranie tapicerki?",
-        a: "Zależy od auta i stanu wnętrza. Jeden z klientów napisał w opinii Google (lipiec 2026), że czyszczenie wnętrza z tapicerką i fotelami trwało u nas około 4 godzin. Termin potwierdzamy przy wycenie.",
       },
       {
         q: "Ile schnie tapicerka po praniu?",
@@ -188,7 +184,7 @@ const EXTRA_CONTENT: Record<string, ServiceContent> = {
       {
         heading: "Jak polerujemy lakier w WM Detail",
         paragraphs: [
-          "Najpierw myjemy auto i oczyszczamy lakier, żeby resztki brudu nie porysowały go podczas pracy. Potem mierzymy grubość powłoki lakierniczej i oglądamy defekty. Na tej podstawie wybieramy pad, pastę i liczbę etapów.",
+          "Najpierw myjemy auto i oczyszczamy lakier, żeby resztki brudu nie porysowały go podczas pracy. Potem oglądamy defekty. Na tej podstawie wybieramy pad, pastę i liczbę etapów.",
           "Po polerowaniu usuwamy resztki pasty i sprawdzamy efekt w świetle, w którym widać pozostałe rysy.",
         ],
       },
