@@ -119,9 +119,6 @@ function Index() {
 
           <div className="relative max-w-7xl mx-auto px-6 py-24 sm:py-32 w-full">
             <div className="max-w-6xl mx-auto text-center">
-              <p className="eyebrow eyebrow-c mb-6">
-                Studio w Dąbrowie Górniczej
-              </p>
               <p className="font-hero text-[12vw] sm:text-[10vw] lg:text-9xl xl:text-[10rem] font-bold tracking-tight leading-[0.95] mb-6" aria-hidden="false">
                 <span className="text-silver">ODPICUJEMY</span>
                 <br />
@@ -134,10 +131,10 @@ function Index() {
                 Detailing wnętrza, korekta lakieru, powłoki ceramiczne i pranie tapicerki. Bezpłatna wycena po telefonie lub zdjęciach auta.
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-4">
-                <a href={BUSINESS.phoneHref} aria-label={`Umów termin — zadzwoń ${BUSINESS.phone}`} className="animate-breathe btn-signal btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 rounded-md font-semibold uppercase tracking-widest text-sm">
+                <a href={BUSINESS.phoneHref} aria-label={`Umów termin — zadzwoń ${BUSINESS.phone}`} className="animate-breathe btn-signal btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm">
                   <Phone className="w-4 h-4" aria-hidden="true" /> Umów termin
                 </a>
-                <a href="#kontakt" className="group btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 border-silver rounded-md font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
+                <a href="#kontakt" className="group btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
                   Poproś o wycenę
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                 </a>
@@ -181,6 +178,11 @@ function Index() {
                 </article>
               ))}
             </div>
+            <div className="mt-10 text-center">
+              <Link to={"/uslugi" as any} className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
+                Zobacz wszystkie usługi <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </section>
 
@@ -207,7 +209,7 @@ function Index() {
               ))}
             </div>
             <div className="mt-10 text-center">
-              <Link to={"/realizacje" as any} className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-md font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
+              <Link to={"/realizacje" as any} className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
                 Zobacz więcej realizacji <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>
@@ -321,7 +323,7 @@ function Index() {
                 <li key={c} className="px-4 py-2 rounded-md border-silver text-sm uppercase tracking-widest text-silver">{c}</li>
               ))}
             </ul>
-            <a href={BUSINESS.phoneHref} className="inline-flex items-center gap-3 px-8 py-4 btn-signal btn-glow rounded-md font-semibold uppercase tracking-widest text-sm">
+            <a href={BUSINESS.phoneHref} className="inline-flex items-center gap-3 px-8 py-4 btn-signal btn-glow rounded-xl font-semibold uppercase tracking-widest text-sm">
               <Phone className="w-4 h-4" aria-hidden="true" /> Zadzwoń teraz
             </a>
           </div>

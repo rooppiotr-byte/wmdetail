@@ -81,7 +81,7 @@ export function AboutSection({ asPage = false }: { asPage?: boolean }) {
           </p>
           <a
             href={BUSINESS.phoneHref}
-            className="btn-signal btn-glow mt-8 inline-flex items-center gap-3 px-8 py-4 rounded-md font-semibold uppercase tracking-widest text-sm"
+            className="btn-signal btn-glow mt-8 inline-flex items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm"
           >
             <Phone className="w-4 h-4" aria-hidden="true" /> {BUSINESS.phone}
           </a>

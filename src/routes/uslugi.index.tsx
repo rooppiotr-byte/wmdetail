@@ -115,7 +115,7 @@ function ServicesHub() {
             <p className="text-muted-foreground mb-6">Zadzwoń lub napisz, a przygotujemy bezpłatną wycenę.</p>
             <a
               href={BUSINESS.phoneHref}
-              className="inline-flex items-center gap-3 px-6 py-3 btn-signal btn-glow rounded-md font-semibold uppercase tracking-widest text-sm transition-colors"
+              className="inline-flex items-center gap-3 px-6 py-3 btn-signal btn-glow rounded-xl font-semibold uppercase tracking-widest text-sm transition-colors"
             >
               <Phone className="w-4 h-4" aria-hidden="true" /> {BUSINESS.phone}
             </a>

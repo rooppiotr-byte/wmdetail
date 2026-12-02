@@ -55,14 +55,14 @@ export function CookieConsent() {
         <button
           type="button"
           onClick={decline}
-          className="inline-flex items-center justify-center rounded-md btn-glow border-silver px-6 py-3 text-sm font-semibold uppercase tracking-widest text-silver hover:bg-secondary"
+          className="inline-flex items-center justify-center rounded-xl btn-glow border-silver px-6 py-3 text-sm font-semibold uppercase tracking-widest text-silver hover:bg-secondary"
         >
           Odrzucam
         </button>
         <button
           type="button"
           onClick={accept}
-          className="inline-flex items-center justify-center rounded-md btn-signal btn-glow px-6 py-3 text-sm font-semibold uppercase tracking-widest transition-colors"
+          className="inline-flex items-center justify-center rounded-xl btn-signal btn-glow px-6 py-3 text-sm font-semibold uppercase tracking-widest transition-colors"
         >
           Akceptuję
         </button>

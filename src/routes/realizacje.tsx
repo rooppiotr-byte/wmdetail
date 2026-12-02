@@ -78,7 +78,7 @@ function PortfolioPage() {
           <div className="mt-12 text-center">
             <a
               href={BUSINESS.phoneHref}
-              className="btn-signal btn-glow inline-flex items-center gap-3 px-8 py-4 rounded-md font-semibold uppercase tracking-widest text-sm"
+              className="btn-signal btn-glow inline-flex items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm"
             >
               <Phone className="w-4 h-4" aria-hidden="true" /> Umów termin
             </a>

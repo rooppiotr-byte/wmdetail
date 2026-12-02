@@ -82,7 +82,7 @@ export function PricingSection({ asPage = false }: { asPage?: boolean }) {
           <div className="mt-8 text-center">
             <Link
               to={"/cennik" as any}
-              className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-md font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary"
+              className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary"
             >
               Zobacz pełny cennik <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
