@@ -114,7 +114,6 @@ function Index() {
             />
             <div className="absolute inset-0 bg-background/65" />
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/40" />
-            <div className="absolute left-1/2 -translate-x-1/2 bottom-0 h-96 w-[40rem] max-w-full rounded-full bg-signal/10 blur-3xl" aria-hidden="true" />
           </div>
 
           <div className="relative max-w-7xl mx-auto px-6 py-24 sm:py-32 w-full">
@@ -131,7 +130,7 @@ function Index() {
                 Detailing wnętrza, korekta lakieru, powłoki ceramiczne i pranie tapicerki. Bezpłatna wycena po telefonie lub zdjęciach auta.
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-4">
-                <a href={BUSINESS.phoneHref} aria-label={`Umów termin — zadzwoń ${BUSINESS.phone}`} className="animate-breathe btn-signal btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm">
+                <a href={BUSINESS.phoneHref} aria-label={`Umów termin — zadzwoń ${BUSINESS.phone}`} className="btn-signal btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm">
                   <Phone className="w-4 h-4" aria-hidden="true" /> Umów termin
                 </a>
                 <a href="#kontakt" className="group btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
