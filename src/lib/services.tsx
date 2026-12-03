@@ -21,11 +21,13 @@ import mycieKomora from "@/assets/mycie-komora.webp";
 import mycieLucidGt from "@/assets/mycie-lucidgt.webp";
 import wizytowkaWmDetail from "@/assets/wizytowka-wmdetail.webp";
 import polerka from "@/assets/korekta-lakieru-polerka.webp";
+import praniefotel from "@/assets/pranie-tapicerki-fotel-lucid.webp";
 
 type GalleryImage = {
   src: string;
   alt: string;
   caption: string;
+  position?: string;
 };
 
 type ServiceMeta = {
@@ -37,6 +39,7 @@ type ServiceMeta = {
   intro: string;
   bullets: string[];
   image: string;
+  imagePosition?: string;
   alt: string;
   gallery: GalleryImage[];
 };
@@ -108,10 +111,11 @@ export const ALL_SERVICES: ServiceMeta[] = [
     h1: "Pranie tapicerki samochodowej w Dąbrowie Górniczej",
     intro: "Pierzemy ekstrakcyjnie fotele i kanapę, a w razie potrzeby podsufitkę i dywaniki. Skórę czyścimy, odżywiamy i impregnujemy.",
     bullets: ["Pranie foteli i kanapy", "Pranie podsufitki", "Pranie dywaników i wykładziny", "Usuwanie plam organicznych", "Neutralizacja zapachów"],
-    image: serviceInterior,
-    alt: "Pranie tapicerki samochodowej w WM Detail Dąbrowie Górniczej",
+    image: praniefotel,
+    imagePosition: "50% 70%",
+    alt: "Fotel i wykładzina Lucida po praniu tapicerki w WM Detail w Dąbrowie Górniczej",
     gallery: [
-      { src: serviceInterior, alt: "Pranie tapicerki i czyszczenie wnętrza samochodu w WM Detail", caption: "Pranie tapicerki — odświeżenie wnętrza samochodu" },
+      { src: praniefotel, alt: "Fotel i wykładzina Lucida po praniu tapicerki w WM Detail w Dąbrowie Górniczej", caption: "Fotel i wykładzina po praniu tapicerki w Lucidzie", position: "50% 70%" },
     ],
   },
   {
@@ -174,7 +178,7 @@ export function ServicePageLayout({ slug, children }: { slug: string; children?:
             <div className="grid gap-6 sm:grid-cols-2">
               {svc.gallery.map((photo) => (
                 <figure key={photo.alt} className="overflow-hidden rounded-xl border-silver bg-graphite shadow-elegant">
-                  <img src={photo.src} alt={photo.alt} width={1280} height={896} loading="lazy" className="h-72 w-full object-cover" />
+                  <img src={photo.src} alt={photo.alt} width={1280} height={896} loading="lazy" className="h-72 w-full object-cover" style={photo.position ? { objectPosition: photo.position } : undefined} />
                   <figcaption className="p-4 text-sm text-muted-foreground">{photo.caption}</figcaption>
                 </figure>
               ))}

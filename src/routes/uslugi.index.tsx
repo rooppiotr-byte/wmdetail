@@ -83,6 +83,7 @@ function ServicesHub() {
                     height={896}
                     loading="lazy"
                     className="h-56 w-full object-cover"
+                    style={s.imagePosition ? { objectPosition: s.imagePosition } : undefined}
                   />
                   <div className="p-6">
                     <h2 className="font-display text-2xl font-semibold mb-2 group-hover:text-silver transition-colors">
