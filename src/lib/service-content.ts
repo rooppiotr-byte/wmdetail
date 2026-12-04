@@ -177,6 +177,10 @@ const EXTRA_CONTENT: Record<string, ServiceContent> = {
         q: "Jak przygotować auto przed wizytą?",
         a: "Wystarczy wyjąć z wnętrza rzeczy osobiste, fotelik dziecięcy i większe przedmioty. Resztą zajmiemy się my. Jeśli w aucie są szczególne plamy lub zapachy, daj nam znać przy umawianiu terminu.",
       },
+      {
+        q: "Jak wygląda usuwanie zapachów z samochodu?",
+        a: "Zaczynamy od źródła: mokrych dywaników, rozlanego napoju, sierści czy dymu w tapicerce. Czyścimy i pierzemy te miejsca, a potem możesz dołożyć ozonowanie wnętrza za 80 zł. Zawieszka zapachowa tylko przykryje problem.",
+      },
     ],
   },
   "korekta-lakieru": {
@@ -192,6 +196,12 @@ const EXTRA_CONTENT: Record<string, ServiceContent> = {
         heading: "Kiedy warto zrobić korektę",
         paragraphs: [
           "Gdy po myjniach szczotkowych zostały rysy, lakier zmatowiał, szykujesz auto do sprzedaży albo masz świeżo kupione używane. Korektę robi się też przed nałożeniem powłoki ceramicznej.",
+        ],
+      },
+      {
+        heading: "Likwidowanie zarysowań i renowacja lakieru",
+        paragraphs: [
+          "Płytkie zarysowania, swirle i matowy nalot usuwamy albo wyraźnie zmniejszamy maszynowym polerowaniem. Tak wygląda u nas renowacja lakieru. Rysy, która przeszła przez lakier bezbarwny, polerka w pełni nie schowa. Wyślij nam jej zdjęcie, a powiemy, czego się spodziewać.",
         ],
       },
     ],
@@ -219,6 +229,12 @@ const EXTRA_CONTENT: Record<string, ServiceContent> = {
         heading: "Powłoka na rok, 3 lata czy 5 lat",
         paragraphs: [
           "Dłuższa przewidywana trwałość to wyższa cena i dłuższa ochrona. Przy wyborze bierzemy pod uwagę, jak używasz auta, gdzie parkujesz i jakiego efektu oczekujesz. Możemy to omówić przez telefon albo przy samochodzie.",
+        ],
+      },
+      {
+        heading: "Zabezpieczenie lakieru: woskowanie czy powłoka ceramiczna?",
+        paragraphs: [
+          "Woskowanie samochodu to prostsze zabezpieczenie lakieru, które działa krócej. Powłoka ceramiczna wymaga więcej przygotowania i trzyma się dłużej. Mamy warianty na rok, 3 lata i 5 lat, od 800 zł. Cenę woskowania podajemy przy wycenie.",
         ],
       },
     ],
@@ -279,6 +295,12 @@ const EXTRA_CONTENT: Record<string, ServiceContent> = {
         paragraphs: [
           "Osobną usługą jest bezpieczne czyszczenie komory silnika połączone z konserwacją plastików. Wykonujemy je ostrożnie, z zabezpieczeniem wrażliwych elementów, aby usunąć brud i oleiste zacieki.",
           "Czysta komora silnika poprawia wygląd auta przy otwartej masce, ułatwia wykrycie ewentualnych wycieków i dobrze wpływa na wrażenie podczas sprzedaży samochodu.",
+        ],
+      },
+      {
+        heading: "Myjnia ręczna w Dąbrowie Górniczej a mycie detailingowe",
+        paragraphs: [
+          "Myjnia bezdotykowa spłukuje głównie luźny brud, a film drogowy zwykle zostaje na lakierze. Mycie detailingowe ma przywrócić autu idealną czystość. Myjemy ręcznie: najpierw pre wash, potem mycie na dwa wiadra, osobno felgi i opony, a na koniec osuszanie i dressing opon. Cena zależy od wielkości auta: S 150 zł, M 180 zł, L 220 zł.",
         ],
       },
     ],
