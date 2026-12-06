@@ -66,7 +66,7 @@ export const ALL_SERVICES: ServiceMeta[] = [
   {
     src: detailingCupra,
     alt: "Wnętrze Cupry po detailingu w WM Detail",
-    caption: "Cupra — kompleksowy detailing wnętrza",
+    caption: "Cupra — kompleksowy detailing wewnętrzny",
   },
   {
     src: detailingLucid,
@@ -76,18 +76,18 @@ export const ALL_SERVICES: ServiceMeta[] = [
   {
     src: serviceInterior,
     alt: "Wnętrze samochodu po detailingu w WM Detail w Dąbrowie Górniczej",
-    caption: "Detailing wnętrza — dokładne czyszczenie kabiny i wykończeń",
+    caption: "Detailing wewnętrzny — dokładne czyszczenie kabiny i wykończeń",
   },
   {
     src: wnetrzeLucidGt,
-    alt: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli w WM Detail",
-    caption: "Lucid Air Grand Touring: mycie wnętrza i pranie foteli",
+    alt: "Wnętrze Lucida Air Grand Touring po detailingu wewnętrznym i praniu foteli w WM Detail",
+    caption: "Lucid Air Grand Touring: detailing wewnętrzny i pranie foteli",
     position: "50% 55%",
   },
   {
     src: tapicerkaAudiA3,
-    alt: "Wnętrze Audi A3 8P po myciu i praniu foteli w WM Detail",
-    caption: "Audi A3 8P: mycie wnętrza i pranie foteli",
+    alt: "Wnętrze Audi A3 8P po detailingu wewnętrznym i praniu foteli w WM Detail",
+    caption: "Audi A3 8P: detailing wewnętrzny i pranie foteli",
     position: "50% 60%",
   },
 ],
@@ -136,10 +136,10 @@ export const ALL_SERVICES: ServiceMeta[] = [
     alt: "Fotel i wykładzina Lucida po praniu tapicerki w WM Detail w Dąbrowie Górniczej",
     gallery: [
       { src: praniefotel, alt: "Fotel i wykładzina Lucida po praniu tapicerki w WM Detail w Dąbrowie Górniczej", caption: "Fotel i wykładzina po praniu tapicerki w Lucidzie", position: "50% 70%" },
-      { src: fotelXpeng, alt: "Jasne skórzane fotele XPeng G9 po praniu w WM Detail", caption: "XPeng G9: pranie foteli i mycie zewnętrzne", position: "50% 62%" },
-      { src: tapicerkaAudiA3, alt: "Materiałowe fotele Audi A3 8P po praniu tapicerki w WM Detail", caption: "Audi A3 8P: pranie foteli i mycie wnętrza", position: "50% 70%" },
-      { src: wnetrzeLucidGt, alt: "Fotel Lucida Air Grand Touring po praniu w WM Detail", caption: "Lucid Air Grand Touring: pranie foteli i mycie wnętrza", position: "50% 62%" },
-      { src: fotelLucidGt, alt: "Skórzane fotele kolejnego Lucida Air Grand Touring po praniu tapicerki w WM Detail", caption: "Kolejny Lucid Air Grand Touring: skórzane fotele po praniu", position: "50% 65%" },
+      { src: fotelXpeng, alt: "Jasne skórzane fotele XPeng G9 po praniu foteli w WM Detail", caption: "XPeng G9: mycie zewnętrzne i pranie foteli", position: "50% 62%" },
+      { src: tapicerkaAudiA3, alt: "Materiałowe fotele Audi A3 8P po praniu foteli w WM Detail", caption: "Audi A3 8P: detailing wewnętrzny i pranie foteli", position: "50% 70%" },
+      { src: wnetrzeLucidGt, alt: "Fotel Lucida Air Grand Touring po praniu foteli w WM Detail", caption: "Lucid Air Grand Touring: detailing wewnętrzny i pranie foteli", position: "50% 62%" },
+      { src: fotelLucidGt, alt: "Skórzane fotele kolejnego Lucida Air Grand Touring po praniu foteli w WM Detail", caption: "Kolejny Lucid Air Grand Touring: pranie foteli", position: "50% 65%" },
     ],
   },
   {
@@ -175,14 +175,14 @@ export const ALL_SERVICES: ServiceMeta[] = [
   },
   {
     src: mycieDreamEdition,
-    alt: "Lucid Air Dream Edition po ręcznym myciu zewnętrznym w WM Detail",
-    caption: "Lucid Air Dream Edition: ręczne mycie zewnętrzne",
+    alt: "Lucid Air Dream Edition po myciu zewnętrznym w WM Detail",
+    caption: "Lucid Air Dream Edition: mycie zewnętrzne",
     position: "50% 58%",
   },
   {
     src: polerowanieTouring,
-    alt: "Lucid Air Touring po myciu zewnętrznym w studio WM Detail",
-    caption: "Lucid Air Touring: mycie zewnętrzne i polerowanie",
+    alt: "Lucid Air Touring po myciu zewnętrznym i polerowaniu lakieru w WM Detail",
+    caption: "Lucid Air Touring: mycie zewnętrzne i polerowanie lakieru",
     position: "50% 62%",
   },
   {
@@ -193,8 +193,8 @@ export const ALL_SERVICES: ServiceMeta[] = [
   },
   {
     src: mycieCupra,
-    alt: "Cupra Born po ręcznym myciu zewnętrznym w Dąbrowie Górniczej",
-    caption: "Cupra Born: ręczne mycie zewnętrzne",
+    alt: "Cupra Born po myciu zewnętrznym w Dąbrowie Górniczej",
+    caption: "Cupra Born: mycie zewnętrzne",
     position: "50% 65%",
   },
 ],
