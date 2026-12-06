@@ -65,6 +65,7 @@ function PortfolioPage() {
                   width={1280}
                   height={896}
                   className="w-full h-60 sm:h-72 object-cover"
+                  style={"position" in p && p.position ? { objectPosition: p.position } : undefined}
                 />
                 <figcaption className="p-4 sm:p-5">
                   <h2 className="font-display text-lg font-semibold leading-tight text-foreground">{p.title}</h2>

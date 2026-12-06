@@ -9,6 +9,13 @@ import portfolio8 from "@/assets/detailing-lucid.webp";
 import portfolio9 from "@/assets/mycie-komora.webp";
 import portfolio10 from "@/assets/mycie-lucidgt.webp";
 import portfolio11 from "@/assets/wizytowka-wmdetail.webp";
+import portfolio12 from "@/assets/mycie-reczne-lucid-air-dream-edition.webp";
+import portfolio13 from "@/assets/polerowanie-lakieru-lucid-air-touring.webp";
+import portfolio14 from "@/assets/detailing-wnetrza-lucid-air-grand-touring.webp";
+import portfolio15 from "@/assets/pranie-tapicerki-audi-a3-8p.webp";
+import portfolio16 from "@/assets/pranie-foteli-xpeng-g9.webp";
+import portfolio17 from "@/assets/pranie-skorzanych-foteli-lucid-gt.webp";
+import portfolio18 from "@/assets/mycie-zewnetrzne-cupra-born.webp";
 
 export const PORTFOLIO = [
   { img: portfolio1, desc: "Czarny Lucid Air Pure po korekcie lakieru i nałożeniu powłoki ceramicznej.", title: "Lucid Air Pure", tag: "Korekta + Ceramika", alt: "Lucid Air Pure po korekcie lakieru i powłoce ceramicznej w WM Detail" },
@@ -56,5 +63,54 @@ export const PORTFOLIO = [
     title: "WM Detail",
     tag: "Dbałość o detale",
     alt: "Wizytówka WM Detail w zadbanym wnętrzu samochodu",
+  },
+  {
+    img: portfolio12, desc: "Lucid Air Dream Edition po ręcznym myciu zewnętrznym.",
+    title: "Lucid Air Dream Edition",
+    tag: "Mycie zewnętrzne",
+    alt: "Lucid Air Dream Edition po ręcznym myciu zewnętrznym w WM Detail",
+    position: "50% 58%",
+  },
+  {
+    img: portfolio13, desc: "Lucid Air Touring po myciu zewnętrznym i polerowaniu lakieru.",
+    title: "Lucid Air Touring",
+    tag: "Mycie i polerowanie",
+    alt: "Lucid Air Touring po myciu i polerowaniu lakieru w WM Detail",
+    position: "50% 62%",
+  },
+  {
+    img: portfolio14, desc: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli.",
+    title: "Lucid Air Grand Touring",
+    tag: "Mycie wnętrza i pranie foteli",
+    alt: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli w WM Detail",
+    position: "50% 55%",
+  },
+  {
+    img: portfolio15, desc: "Audi A3 8P po myciu wnętrza i praniu foteli.",
+    title: "Audi A3 8P",
+    tag: "Mycie wnętrza i pranie foteli",
+    alt: "Wnętrze Audi A3 8P po myciu i praniu foteli w WM Detail",
+    position: "50% 60%",
+  },
+  {
+    img: portfolio16, desc: "XPeng G9 po praniu foteli i myciu zewnętrznym.",
+    title: "XPeng G9",
+    tag: "Pranie foteli i mycie zewnętrzne",
+    alt: "Jasne fotele XPeng G9 po praniu w WM Detail",
+    position: "50% 62%",
+  },
+  {
+    img: portfolio17, desc: "Skórzane fotele w Lucidzie Air Grand Touring po praniu.",
+    title: "Lucid Air Grand Touring (fotele)",
+    tag: "Pranie foteli",
+    alt: "Skórzane fotele Lucida Air Grand Touring po praniu tapicerki w WM Detail",
+    position: "50% 65%",
+  },
+  {
+    img: portfolio18, desc: "Cupra Born po ręcznym myciu zewnętrznym.",
+    title: "Cupra Born",
+    tag: "Mycie zewnętrzne",
+    alt: "Cupra Born po ręcznym myciu zewnętrznym w Dąbrowie Górniczej",
+    position: "50% 65%",
   },
 ];

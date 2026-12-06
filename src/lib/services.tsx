@@ -22,6 +22,13 @@ import mycieLucidGt from "@/assets/mycie-lucidgt.webp";
 import wizytowkaWmDetail from "@/assets/wizytowka-wmdetail.webp";
 import polerka from "@/assets/korekta-lakieru-polerka.webp";
 import praniefotel from "@/assets/pranie-tapicerki-fotel-lucid.webp";
+import mycieDreamEdition from "@/assets/mycie-reczne-lucid-air-dream-edition.webp";
+import polerowanieTouring from "@/assets/polerowanie-lakieru-lucid-air-touring.webp";
+import wnetrzeLucidGt from "@/assets/detailing-wnetrza-lucid-air-grand-touring.webp";
+import tapicerkaAudiA3 from "@/assets/pranie-tapicerki-audi-a3-8p.webp";
+import fotelXpeng from "@/assets/pranie-foteli-xpeng-g9.webp";
+import fotelLucidGt from "@/assets/pranie-skorzanych-foteli-lucid-gt.webp";
+import mycieCupra from "@/assets/mycie-zewnetrzne-cupra-born.webp";
 
 type GalleryImage = {
   src: string;
@@ -71,6 +78,18 @@ export const ALL_SERVICES: ServiceMeta[] = [
     alt: "Wnętrze samochodu po detailingu w WM Detail w Dąbrowie Górniczej",
     caption: "Detailing wnętrza — dokładne czyszczenie kabiny i wykończeń",
   },
+  {
+    src: wnetrzeLucidGt,
+    alt: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli w WM Detail",
+    caption: "Lucid Air Grand Touring: mycie wnętrza i pranie foteli",
+    position: "50% 55%",
+  },
+  {
+    src: tapicerkaAudiA3,
+    alt: "Wnętrze Audi A3 8P po myciu i praniu foteli w WM Detail",
+    caption: "Audi A3 8P: mycie wnętrza i pranie foteli",
+    position: "50% 60%",
+  },
 ],
     
   },
@@ -87,6 +106,7 @@ export const ALL_SERVICES: ServiceMeta[] = [
     gallery: [
       { src: polerka, alt: "Maszynowe polerowanie lakieru w studio WM Detail", caption: "Polerowanie maszynowe w naszym studiu" },
       { src: lucidAirPure, alt: "Czarny Lucid Air Pure po korekcie lakieru w WM Detail w Dąbrowie Górniczej", caption: "Lucid Air Pure — korekta lakieru i powłoka ceramiczna" },
+      { src: polerowanieTouring, alt: "Lucid Air Touring po polerowaniu lakieru w WM Detail", caption: "Lucid Air Touring: mycie zewnętrzne i polerowanie lakieru", position: "50% 62%" },
     ],
   },
   {
@@ -116,6 +136,10 @@ export const ALL_SERVICES: ServiceMeta[] = [
     alt: "Fotel i wykładzina Lucida po praniu tapicerki w WM Detail w Dąbrowie Górniczej",
     gallery: [
       { src: praniefotel, alt: "Fotel i wykładzina Lucida po praniu tapicerki w WM Detail w Dąbrowie Górniczej", caption: "Fotel i wykładzina po praniu tapicerki w Lucidzie", position: "50% 70%" },
+      { src: fotelXpeng, alt: "Jasne skórzane fotele XPeng G9 po praniu w WM Detail", caption: "XPeng G9: pranie foteli i mycie zewnętrzne", position: "50% 62%" },
+      { src: tapicerkaAudiA3, alt: "Materiałowe fotele Audi A3 8P po praniu tapicerki w WM Detail", caption: "Audi A3 8P: pranie foteli i mycie wnętrza", position: "50% 70%" },
+      { src: wnetrzeLucidGt, alt: "Fotel Lucida Air Grand Touring po praniu w WM Detail", caption: "Lucid Air Grand Touring: pranie foteli i mycie wnętrza", position: "50% 62%" },
+      { src: fotelLucidGt, alt: "Skórzane fotele Lucida Air Grand Touring po praniu tapicerki", caption: "Lucid Air Grand Touring: skórzane fotele po praniu", position: "50% 65%" },
     ],
   },
   {
@@ -148,6 +172,30 @@ export const ALL_SERVICES: ServiceMeta[] = [
     src: audiEtronMycie,
     alt: "Audi e-tron Sportback po myciu zewnętrznym w WM Detail",
     caption: "Audi e-tron Sportback — mycie zewnętrzne i pielęgnacja karoserii",
+  },
+  {
+    src: mycieDreamEdition,
+    alt: "Lucid Air Dream Edition po ręcznym myciu zewnętrznym w WM Detail",
+    caption: "Lucid Air Dream Edition: ręczne mycie zewnętrzne",
+    position: "50% 58%",
+  },
+  {
+    src: polerowanieTouring,
+    alt: "Lucid Air Touring po myciu zewnętrznym w studio WM Detail",
+    caption: "Lucid Air Touring: mycie zewnętrzne i polerowanie",
+    position: "50% 62%",
+  },
+  {
+    src: fotelXpeng,
+    alt: "XPeng G9 po myciu zewnętrznym i praniu foteli w WM Detail",
+    caption: "XPeng G9: mycie zewnętrzne i pranie foteli",
+    position: "50% 62%",
+  },
+  {
+    src: mycieCupra,
+    alt: "Cupra Born po ręcznym myciu zewnętrznym w Dąbrowie Górniczej",
+    caption: "Cupra Born: ręczne mycie zewnętrzne",
+    position: "50% 65%",
   },
 ],
     
