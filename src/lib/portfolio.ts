@@ -79,8 +79,8 @@ export const PORTFOLIO = [
     position: "50% 62%",
   },
   {
-    img: portfolio14, desc: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli.",
-    title: "Lucid Air Grand Touring",
+    img: portfolio14, desc: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli. To inny egzemplarz niż Lucid Air Grand Touring z osobnego prania foteli.",
+    title: "Lucid Air Grand Touring (mycie wnętrza)",
     tag: "Mycie wnętrza i pranie foteli",
     alt: "Wnętrze Lucida Air Grand Touring po myciu i praniu foteli w WM Detail",
     position: "50% 55%",
@@ -100,8 +100,8 @@ export const PORTFOLIO = [
     position: "50% 62%",
   },
   {
-    img: portfolio17, desc: "Skórzane fotele w Lucidzie Air Grand Touring po praniu.",
-    title: "Lucid Air Grand Touring (fotele)",
+    img: portfolio17, desc: "Skórzane fotele w kolejnym Lucidzie Air Grand Touring po praniu. To inny egzemplarz niż Lucid Air Grand Touring z myciem wnętrza.",
+    title: "Lucid Air Grand Touring (pranie foteli)",
     tag: "Pranie foteli",
     alt: "Skórzane fotele Lucida Air Grand Touring po praniu tapicerki w WM Detail",
     position: "50% 65%",

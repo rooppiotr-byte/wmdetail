@@ -139,7 +139,7 @@ export const ALL_SERVICES: ServiceMeta[] = [
       { src: fotelXpeng, alt: "Jasne skórzane fotele XPeng G9 po praniu w WM Detail", caption: "XPeng G9: pranie foteli i mycie zewnętrzne", position: "50% 62%" },
       { src: tapicerkaAudiA3, alt: "Materiałowe fotele Audi A3 8P po praniu tapicerki w WM Detail", caption: "Audi A3 8P: pranie foteli i mycie wnętrza", position: "50% 70%" },
       { src: wnetrzeLucidGt, alt: "Fotel Lucida Air Grand Touring po praniu w WM Detail", caption: "Lucid Air Grand Touring: pranie foteli i mycie wnętrza", position: "50% 62%" },
-      { src: fotelLucidGt, alt: "Skórzane fotele Lucida Air Grand Touring po praniu tapicerki", caption: "Lucid Air Grand Touring: skórzane fotele po praniu", position: "50% 65%" },
+      { src: fotelLucidGt, alt: "Skórzane fotele kolejnego Lucida Air Grand Touring po praniu tapicerki w WM Detail", caption: "Kolejny Lucid Air Grand Touring: skórzane fotele po praniu", position: "50% 65%" },
     ],
   },
   {
