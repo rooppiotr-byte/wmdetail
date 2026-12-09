@@ -89,8 +89,8 @@ export const Route = createFileRoute("/")({
 const services = [
   { icon: Droplets, title: "Mycie detailingowe", desc: "Pre wash, opony i felgi, wnęki drzwi, osuszanie, szyby.", img: mycieImg, to: "/uslugi/mycie-detailingowe", alt: "Audi e-tron Sportback po myciu detailingowym w WM Detail w Dąbrowie Górniczej" },
   { icon: Sparkles, title: "Korekta lakieru", desc: "Usuwanie rys, hologramów i defektów. Poprawa połysku i redukcja zarysowań.", img: korektaImg, pos: "50% 62%", to: "/uslugi/korekta-lakieru", alt: "Maszynowa korekta lakieru w studio WM Detail w Dąbrowie Górniczej" },
-  { icon: Shield, title: "Powłoki ceramiczne", desc: "Profesjonalne powłoki kwarcowe i ceramiczne. Hydrofobowość, głębia koloru i długoletnia ochrona lakieru.", img: serviceCeramic, to: "/uslugi/powloki-ceramiczne", alt: "Lucid Air po korekcie lakieru i powłoce ceramicznej w WM Detail" },
-  { icon: Sofa, title: "Detailing wnętrza", desc: "Pranie tapicerki, czyszczenie skóry, dezynfekcja ozonem. Wnętrze jak prosto z salonu.", img: wnetrzeImg, to: "/uslugi/detailing-wnetrza", alt: "Wnętrze Lucida po detailingu w WM Detail w Dąbrowie Górniczej" },
+  { icon: Shield, title: "Powłoki ceramiczne", desc: "Ceramika na 1, 3 lub 5 lat. Ochrona lakieru i głębia koloru.", img: serviceCeramic, to: "/uslugi/powloki-ceramiczne", alt: "Lucid Air po korekcie lakieru i powłoce ceramicznej w WM Detail" },
+  { icon: Sofa, title: "Detailing wnętrza", desc: "Pranie tapicerki, czyszczenie skóry, ozonowanie. Wnętrze jak z salonu.", img: wnetrzeImg, to: "/uslugi/detailing-wnetrza", alt: "Wnętrze Lucida po detailingu w WM Detail w Dąbrowie Górniczej" },
 ];
 
 
@@ -102,35 +102,35 @@ function Index() {
 
       <main id="top">
         {/* HERO */}
-        <section className="relative min-h-[100svh] flex items-center pt-20" aria-labelledby="hero-heading">
+        <section className="relative min-h-[82svh] md:min-h-[100svh] flex items-center pt-20" aria-labelledby="hero-heading">
           <div className="absolute inset-0">
             <img
               src={heroCar}
               alt="Premium car detailing — studio WM Detail w Dąbrowie Górniczej"
-              className="w-full h-full object-cover opacity-60"
+              className="w-full h-full object-cover opacity-80"
               width={1920}
               height={1088}
               fetchPriority="high"
             />
-            <div className="absolute inset-0 bg-background/65" />
+            <div className="absolute inset-0 bg-gradient-to-r from-background via-background/75 to-background/10" />
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/40" />
           </div>
 
-          <div className="relative max-w-7xl mx-auto px-6 py-24 sm:py-32 w-full">
-            <div className="max-w-6xl mx-auto text-center">
-              <p className="font-hero text-[12vw] sm:text-[10vw] lg:text-9xl xl:text-[10rem] font-bold tracking-tight leading-[0.95] mb-6" aria-hidden="false">
+          <div className="relative max-w-7xl mx-auto px-6 py-20 sm:py-32 w-full">
+            <div className="max-w-2xl text-left">
+              <p className="font-hero text-[2.75rem] sm:text-6xl lg:text-7xl font-bold tracking-normal leading-[1.02] mb-6" aria-hidden="false">
                 <span className="text-silver">ODPICUJEMY</span>
                 <br />
                 <span className="text-foreground">TWOJĄ FURĘ!</span>
               </p>
-              <h1 id="hero-heading" className="font-display text-2xl sm:text-3xl font-semibold text-foreground/90 mb-6">
+              <h1 id="hero-heading" className="font-display text-xl sm:text-2xl font-semibold text-foreground/90 mb-4">
                 Detailing samochodowy Dąbrowa Górnicza
               </h1>
-              <p className="text-lg sm:text-xl text-muted-foreground max-w-xl mx-auto leading-relaxed mb-10">
+              <p className="text-base sm:text-lg text-muted-foreground max-w-xl leading-relaxed mb-8 sm:mb-10">
                 Detailing wnętrza, korekta lakieru, powłoki ceramiczne i pranie tapicerki. Bezpłatna wycena po telefonie lub zdjęciach auta.
               </p>
-              <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-4">
-                <a href={BUSINESS.phoneHref} aria-label={`Umów termin — zadzwoń ${BUSINESS.phone}`} className="btn-signal btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-start gap-4">
+                <a href={BUSINESS.phoneHref} aria-label={`Umów termin — zadzwoń ${BUSINESS.phone}`} className="btn-signal btn-glow hidden md:inline-flex justify-center items-center gap-3 px-8 py-4 rounded-xl font-semibold uppercase tracking-widest text-sm">
                   <Phone className="w-4 h-4" aria-hidden="true" /> Umów termin
                 </a>
                 <a href="#kontakt" className="group btn-glow inline-flex justify-center items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
@@ -171,7 +171,7 @@ function Index() {
                         {s.title}
                       </Link>
                     </h3>
-                    <p className="text-sm text-foreground/85 leading-relaxed line-clamp-2">{s.desc}</p>
+                    <p className="text-sm text-foreground/85 leading-relaxed line-clamp-3">{s.desc}</p>
                     <ArrowRight className="absolute right-5 top-5 w-4 h-4 text-signal transition-transform group-hover:translate-x-1" aria-hidden="true" />
                   </div>
                 </article>

@@ -54,7 +54,7 @@ export function SiteHeader() {
                 </Link>
               </li>
             ))}
-            <li className="pt-3">
+            <li className="hidden pt-3 md:block">
               <a href={BUSINESS.phoneHref} className="inline-flex w-full items-center justify-center gap-2 rounded-xl btn-signal btn-glow px-5 py-3 text-sm font-semibold uppercase tracking-widest">
                 <Phone className="h-4 w-4" aria-hidden="true" />
                 Zadzwoń: {BUSINESS.phone}
