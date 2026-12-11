@@ -16,6 +16,7 @@ import portfolio15 from "@/assets/pranie-tapicerki-audi-a3-8p.webp";
 import portfolio16 from "@/assets/pranie-foteli-xpeng-g9.webp";
 import portfolio17 from "@/assets/pranie-skorzanych-foteli-lucid-gt.webp";
 import portfolio18 from "@/assets/mycie-zewnetrzne-cupra-born.webp";
+import portfolio19 from "@/assets/mycie-polerowanie-lakieru-volkswagen-id-buzz.webp";
 
 export const PORTFOLIO = [
   { img: portfolio1, desc: "Czarny Lucid Air Pure po korekcie lakieru i nałożeniu powłoki ceramicznej.", title: "Lucid Air Pure", tag: "Korekta + Ceramika", alt: "Lucid Air Pure po korekcie lakieru i powłoce ceramicznej w WM Detail" },
@@ -112,5 +113,12 @@ export const PORTFOLIO = [
     tag: "Mycie zewnętrzne",
     alt: "Cupra Born po myciu zewnętrznym w Dąbrowie Górniczej",
     position: "50% 65%",
+  },
+  {
+    img: portfolio19, desc: "Biały Volkswagen ID. Buzz po myciu zewnętrznym i polerowaniu lakieru.",
+    title: "Volkswagen ID. Buzz",
+    tag: "Mycie zewnętrzne + Polerowanie lakieru",
+    alt: "Biały Volkswagen ID. Buzz po myciu zewnętrznym i polerowaniu lakieru w WM Detail",
+    position: "50% 55%",
   },
 ];

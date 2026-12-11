@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Sparkles, Droplets, Sofa, Shield, MapPin, Phone, Mail, Instagram, ArrowRight, Clock } from "lucide-react";
 import heroCar from "@/assets/detailing-samochodu-lucid-air.webp";
 import serviceCeramic from "@/assets/lucid-air-detailing-korekta-ceramika.webp";
-import { PORTFOLIO } from "@/lib/portfolio";
+import { RotatingPortfolio } from "@/components/RotatingPortfolio";
 import korektaImg from "@/assets/korekta-lakieru-polerka.webp";
 import wnetrzeImg from "@/assets/lucid-wnetrze-detailing.webp";
 import mycieImg from "@/assets/mycie-zewnetrzne-audi.webp";
@@ -195,18 +195,7 @@ function Index() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-              {PORTFOLIO.slice(0, 8).map((p) => (
-                <figure key={p.title + p.tag} className="group relative overflow-hidden rounded-lg border-silver">
-                  <img src={p.img} alt={p.alt} loading="lazy" width={1280} height={896} className="w-full h-40 sm:h-52 object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-transparent" />
-                  <figcaption className="absolute bottom-0 inset-x-0 p-3 sm:p-4">
-                    <h3 className="font-display text-sm sm:text-base font-semibold leading-tight text-foreground">{p.title}</h3>
-                    <p className="text-[11px] uppercase tracking-[0.18em] text-foreground/90 mt-1">{p.tag}</p>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+            <RotatingPortfolio />
             <div className="mt-10 text-center">
               <Link to={"/realizacje" as any} className="btn-glow inline-flex items-center gap-3 px-8 py-4 border-silver rounded-xl font-semibold uppercase tracking-widest text-sm text-silver hover:bg-secondary">
                 Zobacz więcej realizacji <ArrowRight className="w-4 h-4" aria-hidden="true" />
