@@ -17,6 +17,9 @@ import portfolio16 from "@/assets/pranie-foteli-xpeng-g9.webp";
 import portfolio17 from "@/assets/pranie-skorzanych-foteli-lucid-gt.webp";
 import portfolio18 from "@/assets/mycie-zewnetrzne-cupra-born.webp";
 import portfolio19 from "@/assets/mycie-polerowanie-lakieru-volkswagen-id-buzz.webp";
+import portfolio20 from "@/assets/volkswagen-id-buzz-detailing-wnetrza.webp";
+import portfolio21 from "@/assets/skoda-superb-detailing-wnetrza-pranie-foteli.webp";
+import portfolio22 from "@/assets/toyota-corolla-detailing-wnetrza.webp";
 
 export const PORTFOLIO = [
   { img: portfolio1, desc: "Czarny Lucid Air Pure po korekcie lakieru i nałożeniu powłoki ceramicznej.", title: "Lucid Air Pure", tag: "Korekta + Ceramika", alt: "Lucid Air Pure po korekcie lakieru i powłoce ceramicznej w WM Detail" },
@@ -120,5 +123,26 @@ export const PORTFOLIO = [
     tag: "Mycie zewnętrzne + Polerowanie lakieru",
     alt: "Biały Volkswagen ID. Buzz po myciu zewnętrznym i polerowaniu lakieru w WM Detail",
     position: "50% 55%",
+  },
+  {
+    img: portfolio20, desc: "Kabina białego Volkswagena ID. Buzz po detailingu wewnętrznym: kokpit, fotel i podłoga.",
+    title: "Volkswagen ID. Buzz (wnętrze)",
+    tag: "Detailing wewnętrzny",
+    alt: "Wnętrze Volkswagena ID. Buzz po detailingu wewnętrznym w WM Detail",
+    position: "50% 15%",
+  },
+  {
+    img: portfolio21, desc: "Wnętrze Skody Superb po detailingu wewnętrznym i praniu foteli z alcantary.",
+    title: "Skoda Superb",
+    tag: "Detailing wewnętrzny + Pranie foteli",
+    alt: "Wnętrze Skody Superb po detailingu wewnętrznym i praniu foteli z alcantary w WM Detail",
+    position: "50% 40%",
+  },
+  {
+    img: portfolio22, desc: "Kokpit, fotel kierowcy i dywaniki Toyoty Corolli po detailingu wewnętrznym.",
+    title: "Toyota Corolla",
+    tag: "Detailing wewnętrzny",
+    alt: "Wnętrze Toyoty Corolli po detailingu wewnętrznym w WM Detail w Dąbrowie Górniczej",
+    position: "50% 28%",
   },
 ];
